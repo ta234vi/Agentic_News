@@ -1,0 +1,100 @@
+<!-- index.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0" />
+
+  <title>Agentic News</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+
+  <nav class="navbar">
+
+    <div class="logo">
+      📰 Agentic News
+    </div>
+
+    <div class="nav-links">
+
+      <button onclick="fetchNews('all')">
+        All
+      </button>
+
+      <button onclick="fetchNews('technology')">
+        Technology
+      </button>
+
+      <button onclick="fetchNews('sports')">
+        Sports
+      </button>
+
+      <button onclick="fetchNews('business')">
+        Business
+      </button>
+
+      <button onclick="fetchNews('health')">
+        Health
+      </button>
+
+    </div>
+
+  </nav>
+
+  <!-- HERO -->
+
+  <section class="hero">
+
+    <div class="hero-glow"></div>
+
+    <h1>
+      AI Powered <span>News Aggregator</span>
+    </h1>
+
+    <p>
+      Experience futuristic real-time news with intelligent summaries,
+      categorized articles and a beautiful modern interface.
+    </p>
+
+    <button class="hero-btn"
+            onclick="fetchNews('all')">
+
+      Explore Latest News
+
+    </button>
+
+  </section>
+
+  <!-- LOADING -->
+
+  <div id="loading"
+       class="loading hidden">
+
+      Fetching Latest News...
+
+  </div>
+
+  <!-- NEWS -->
+
+  <section id="news-container"
+           class="news-grid">
+
+  </section>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
